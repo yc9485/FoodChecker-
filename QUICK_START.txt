@@ -1,0 +1,50 @@
+QUICK START - Food Scanner App
+================================
+
+STEP 1: Install Node.js
+------------------------
+1. Go to: https://nodejs.org/
+2. Download and install the LTS version
+3. Restart your terminal/command prompt
+
+STEP 2: Choose Installation Method
+-----------------------------------
+
+METHOD A - FASTEST (Test with Expo Go):
+1. Install "Expo Go" app on your phone from Play Store/App Store
+2. Double-click "BUILD_COMMANDS.bat" in this folder
+3. Choose option 1
+4. Scan the QR code with Expo Go app
+
+METHOD B - PERMANENT (Build APK):
+1. Create free account at: https://expo.dev/signup
+2. Double-click "BUILD_COMMANDS.bat" in this folder
+3. Choose option 2
+4. Follow the prompts to login
+5. Wait for build to complete (10-20 min)
+6. Download APK from the provided link
+7. Install on your phone
+
+MANUAL COMMANDS:
+----------------
+If you prefer to run commands manually:
+
+# Install dependencies
+npm install
+
+# Start development server
+npm start
+
+# Build APK
+npm install -g eas-cli
+eas login
+eas build:configure
+eas build --platform android --profile preview
+
+TROUBLESHOOTING:
+----------------
+- If "npm is not recognized": Install Node.js and restart terminal
+- If camera doesn't work: Grant camera permissions in phone settings
+- If build fails: Make sure you're logged in with "eas login"
+
+Need help? Check SETUP_GUIDE.md for detailed instructions.

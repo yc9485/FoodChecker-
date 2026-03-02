@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Food Scanner",
+    "slug": "food-scanner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to scan food packages."
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.foodscanner.app"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.foodscanner.app"
+    }
+  }
+}

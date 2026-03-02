@@ -1,0 +1,43 @@
+========================================
+FOOD SCANNER APP - INSTALLATION GUIDE
+========================================
+
+Follow these steps IN ORDER:
+
+STEP 1: Install Node.js
+------------------------
+Double-click: 1_INSTALL_NODEJS.bat
+
+This will open the Node.js website.
+Download and install it (takes 2-3 minutes).
+
+
+STEP 2: Build the App
+----------------------
+After Node.js is installed, double-click: 2_BUILD_APP.bat
+
+This will download all app dependencies (takes 3-5 minutes).
+
+
+STEP 3: Choose Testing Method
+------------------------------
+
+OPTION A - Quick Test (Recommended):
+  - Install "Expo Go" app on your phone
+  - Double-click: 3_START_APP.bat
+  - Scan QR code with Expo Go
+  - App runs immediately!
+
+OPTION B - Permanent APK:
+  - Create account at: https://expo.dev/signup
+  - Double-click: 4_BUILD_APK.bat
+  - Wait 10-20 minutes
+  - Download and install APK
+
+
+NEED HELP?
+----------
+If you get stuck, check SETUP_GUIDE.md for detailed instructions.
+
+
+START NOW: Double-click 1_INSTALL_NODEJS.bat
