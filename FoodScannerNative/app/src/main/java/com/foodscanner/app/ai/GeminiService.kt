@@ -57,7 +57,7 @@ class GeminiService(private val apiKey: String) {
                     400 -> "Bad Request: $errorMsg"
                     401 -> "Invalid API key: $errorMsg"
                     403 -> "API Forbidden: $errorMsg\n\nPlease enable Generative Language API at:\nconsole.cloud.google.com"
-                    404 -> "Model not found: $errorMsg\n\nTried: gemini-1.5-flash-latest\n\nPlease check if Generative Language API is enabled at:\nconsole.cloud.google.com/apis/library"
+                    404 -> "Model not found: $errorMsg\n\nUsing model: gemini-2.5-flash\n\nPlease check if Generative Language API is enabled at:\nconsole.cloud.google.com/apis/library"
                     429 -> "Rate limit exceeded: $errorMsg"
                     else -> "API Error ($responseCode): $errorMsg"
                 }
